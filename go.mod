@@ -3,7 +3,7 @@ module github.com/phomola/jsonschema-go
 go 1.25
 
 require (
-	github.com/google/jsonschema-go v0.4.2
+	github.com/google/jsonschema-go v0.4.3
 	github.com/stretchr/testify v1.11.1
 )
 
